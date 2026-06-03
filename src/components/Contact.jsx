@@ -199,11 +199,9 @@ export default function Contact() {
                     fontWeight: 700, fontSize: '0.92rem', padding: '13px',
                     borderRadius: 10, border: 'none', cursor: 'pointer',
                     display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
-                    transition: 'opacity 0.2s, transform 0.2s',
                     opacity: status === 'loading' ? 0.7 : 1,
+                    WebkitTapHighlightColor: 'transparent',
                   }}
-                  onMouseEnter={e => { if (status !== 'loading') { e.currentTarget.style.transform = 'translateY(-1px)'; e.currentTarget.style.opacity = '0.9'; } }}
-                  onMouseLeave={e => { e.currentTarget.style.transform = ''; e.currentTarget.style.opacity = status === 'loading' ? '0.7' : '1'; }}
                 >
                   {status === 'loading' ? <><Loader size={16} style={{ animation: 'spin 1s linear infinite' }} /> Enviando…</> : <><Send size={15} /> Enviar mensaje</>}
                 </button>
