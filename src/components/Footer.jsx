@@ -1,4 +1,4 @@
-import { Shield, Mail, Phone } from 'lucide-react';
+import { HardHat, Mail, Phone } from 'lucide-react';
 import { personal } from '../data';
 import { t } from '../theme';
 
@@ -8,7 +8,7 @@ export default function Footer() {
       <div style={{ maxWidth: 1100, margin: '0 auto', display: 'flex', flexWrap: 'wrap', gap: 14, justifyContent: 'space-between', alignItems: 'center' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <div style={{ width: 32, height: 32, borderRadius: 8, background: t.grad, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <Shield size={15} color="#0a0a08" strokeWidth={2.8} />
+            <HardHat size={17} color="#0a0a08" strokeWidth={2.5} />
           </div>
           <div>
             <div style={{ color: t.text, fontWeight: 700, fontSize: '0.88rem' }}>Verónica Vargas</div>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, ArrowDown, Shield, CheckCircle } from 'lucide-react';
+import { MapPin, ArrowDown, HardHat, CheckCircle } from 'lucide-react';
 import { personal, stats } from '../data';
 import { t } from '../theme';
 
@@ -83,7 +83,7 @@ export default function Hero() {
             backdropFilter: 'blur(8px)',
             borderRadius: 50, padding: '5px 16px',
           }}>
-            <Shield size={12} color={t.em} />
+            <HardHat size={13} color={t.em} />
             <span style={{ fontSize: '0.76rem', color: t.em, fontWeight: 600, letterSpacing: '0.04em' }}>
               Matrícula vigente · Disponible jornada completa
             </span>

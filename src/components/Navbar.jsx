@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Shield } from 'lucide-react';
+import { Menu, X, HardHat } from 'lucide-react';
 import { t } from '../theme';
 
 const links = [
@@ -53,7 +53,7 @@ export default function Navbar() {
             width: 32, height: 32, borderRadius: 9, background: t.grad,
             display: 'flex', alignItems: 'center', justifyContent: 'center',
           }}>
-            <Shield size={15} color="#0a0a08" strokeWidth={2.8} />
+            <HardHat size={17} color="#0a0a08" strokeWidth={2.5} />
           </div>
           <span style={{ fontWeight: 700, fontSize: '0.9rem', color: t.text, letterSpacing: '-0.02em' }}>
             Verónica Vargas
